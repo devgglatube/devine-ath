@@ -4200,8 +4200,8 @@
   "pr": [
    {
     "d": "meteora",
-    "q": "SOL",
-    "a": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8"
+    "q": "cbBTC",
+    "a": "FV7Y42oBKfdm5BwszydeUmvsojzpnJ2hFrwxkTW4oDj4"
    }
   ]
  },
@@ -6039,9 +6039,9 @@
   "bz": 0,
   "pr": [
    {
-    "d": "meteora",
+    "d": "orca",
     "q": "SOL",
-    "a": "3Mt1bpU3fnSXyPEm66HKKXyQTpLWrwYziPLqwTqK4ZT7"
+    "a": "27ExzqiGapKFd6NhffapRfdSkuykTVUqY5qeuNnrzBNm"
    }
   ]
  },
@@ -11880,6 +11880,88 @@
     "d": "pumpswap",
     "q": "SOL",
     "a": "54AWrt1Kw1p8gpriF4adKTvnQQhA3TJpvSZzTKPCxaL8"
+   }
+  ]
+ },
+ {
+  "id": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
+  "n": "PumpChan",
+  "t": "PUMPCHAN",
+  "img": "https://coin-images.coingecko.com/coins/images/102180463/large/cgpgdu48gvw5h9qsqvyvrw4ut0vs.?1795768569",
+  "ho": 15917,
+  "c": "Solana",
+  "l": "26 novembre 2026",
+  "d": "PumpChan (PUMPCHAN) is a meme token on the Solana blockchain built around a simple visual idea: the combination of a pump.fun-style bonding curve or chart with a chan character. The project’s identity",
+  "ath": 31246806,
+  "ch": [
+   1110235,
+   1367010,
+   6838809,
+   6887180,
+   8210201,
+   8601491,
+   8968798,
+   9181595,
+   8726066,
+   10066232,
+   9884535,
+   9903794,
+   10228813,
+   11666460,
+   14354567,
+   15416630,
+   15634837,
+   15626608,
+   16541482,
+   16588704,
+   17940141,
+   17494523,
+   16098781,
+   15665666,
+   11823176,
+   12466061,
+   11419878,
+   11291423,
+   11720436,
+   7656324,
+   7931427,
+   10477589,
+   12756883,
+   19800648,
+   19677982,
+   19686520,
+   31246806,
+   27198022,
+   27579092,
+   26059122,
+   25144874,
+   24894985,
+   22287621,
+   22756531,
+   21896336,
+   20706241,
+   15216745,
+   9426854,
+   8781060,
+   2143336,
+   2528697,
+   1933401,
+   1553682,
+   1424495,
+   1225924,
+   1013499,
+   884914,
+   743813,
+   489554,
+   355790
+  ],
+  "b": 5,
+  "bz": 0,
+  "pr": [
+   {
+    "d": "pumpswap",
+    "q": "SOL",
+    "a": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB"
    }
   ]
  }
