@@ -6039,9 +6039,9 @@
   "bz": 0,
   "pr": [
    {
-    "d": "orca",
+    "d": "meteora",
     "q": "SOL",
-    "a": "27ExzqiGapKFd6NhffapRfdSkuykTVUqY5qeuNnrzBNm"
+    "a": "3Mt1bpU3fnSXyPEm66HKKXyQTpLWrwYziPLqwTqK4ZT7"
    }
   ]
  },
@@ -11962,6 +11962,88 @@
     "d": "pumpswap",
     "q": "SOL",
     "a": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB"
+   }
+  ]
+ },
+ {
+  "id": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+  "n": "Circle xStock",
+  "t": "CRCLx",
+  "img": "https://coin-images.coingecko.com/coins/images/66918/large/CRCLx.png?1751052233",
+  "ho": 25687,
+  "c": "Solana",
+  "l": "11 février 2026",
+  "d": "For too long, investing has come with barriers. Borders. Brokers. Limitations. It’s been complicated, costly, and — for millions — out of reach. xStocks were created to change that.\n\nxStocks are token",
+  "ath": 127421152,
+  "ch": [
+   96838304,
+   95681051,
+   83111793,
+   89183480,
+   74955439,
+   81169382,
+   78320426,
+   80052753,
+   74620034,
+   72908845,
+   73772594,
+   79347272,
+   75040599,
+   77014218,
+   73814982,
+   72600456,
+   76435631,
+   80477246,
+   84778788,
+   85940000,
+   96465067,
+   105108174,
+   109629461,
+   103852549,
+   113521187,
+   123157880,
+   127421152,
+   111370659,
+   109389138,
+   101636898,
+   110214840,
+   113981252,
+   110659315,
+   106719595,
+   98128504,
+   99032681,
+   100811307,
+   101855409,
+   97930759,
+   99352235,
+   98278843,
+   102622852,
+   101641996,
+   96810327,
+   87572850,
+   90546712,
+   80830363,
+   82207632,
+   76903490,
+   69887017,
+   65160632,
+   59089329,
+   57527891,
+   59686173,
+   59469769,
+   55402530,
+   53117225,
+   60044250,
+   54466620,
+   48335609
+  ],
+  "b": 5,
+  "bz": 0,
+  "pr": [
+   {
+    "d": "raydium",
+    "q": "USDC",
+    "a": "GYqHjuDzTiw7i52Xv1qohDE6eJr6eSZpsrBVikGZyaFV"
    }
   ]
  }
