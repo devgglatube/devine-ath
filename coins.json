@@ -6039,9 +6039,9 @@
   "bz": 0,
   "pr": [
    {
-    "d": "meteora",
+    "d": "orca",
     "q": "SOL",
-    "a": "3Mt1bpU3fnSXyPEm66HKKXyQTpLWrwYziPLqwTqK4ZT7"
+    "a": "27ExzqiGapKFd6NhffapRfdSkuykTVUqY5qeuNnrzBNm"
    }
   ]
  },
@@ -12878,6 +12878,88 @@
     "d": "pumpswap",
     "q": "SOL",
     "a": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw"
+   }
+  ]
+ },
+ {
+  "id": "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw",
+  "n": "TEH EPIK DUCK",
+  "t": "EPIK",
+  "img": "https://coin-images.coingecko.com/coins/images/36823/large/EpikDuck-PFP.JPG?1736975507",
+  "ho": 14337,
+  "c": "Solana",
+  "l": "3 avril 2024",
+  "d": "Memecoin created on Solana about an OG duck meme",
+  "ath": 27321354,
+  "ch": [
+   431483,
+   408532,
+   425635,
+   454765,
+   469581,
+   449575,
+   437158,
+   425911,
+   431948,
+   408876,
+   421957,
+   400646,
+   1055425,
+   27321354,
+   5321004,
+   5301331,
+   5431583,
+   4271943,
+   4466082,
+   4552292,
+   4716986,
+   3895958,
+   3879516,
+   3633348,
+   3074744,
+   2768140,
+   2355179,
+   1929541,
+   2293299,
+   1993829,
+   2222721,
+   2257075,
+   2121117,
+   1873113,
+   1982535,
+   1960067,
+   1677953,
+   1548941,
+   1986496,
+   1746383,
+   1792904,
+   1560565,
+   1649227,
+   1699499,
+   1647872,
+   1678539,
+   1610078,
+   1477055,
+   1414328,
+   1447148,
+   1420180,
+   1339626,
+   1339336,
+   1325431,
+   1349579,
+   1066135,
+   1112009,
+   1079806,
+   1063266,
+   1989795
+  ],
+  "b": 4,
+  "bz": 0,
+  "pr": [
+   {
+    "d": "raydium",
+    "q": "SOL",
+    "a": "AZaaQaRhp1ys9VaJBRZYbmPz3JSBSp7m8cSSrLBn4BP9"
    }
   ]
  }
