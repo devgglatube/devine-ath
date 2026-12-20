@@ -4199,9 +4199,9 @@
   "bz": 0,
   "pr": [
    {
-    "d": "meteora",
-    "q": "MM",
-    "a": "3dQ4KGGVc4gv5CwnM1pEKzxJLbYaPJmmzBsyZqq31YR6"
+    "d": "pancakeswap",
+    "q": "SOL",
+    "a": "4nDy9TQUTfqbmexZi25ujv11KMkDfFMmGeKPRw8HryWY"
    }
   ]
  },
@@ -6039,9 +6039,9 @@
   "bz": 0,
   "pr": [
    {
-    "d": "orca",
+    "d": "meteora",
     "q": "SOL",
-    "a": "27ExzqiGapKFd6NhffapRfdSkuykTVUqY5qeuNnrzBNm"
+    "a": "3Mt1bpU3fnSXyPEm66HKKXyQTpLWrwYziPLqwTqK4ZT7"
    }
   ]
  },
@@ -12043,7 +12043,7 @@
    {
     "d": "raydium",
     "q": "USDC",
-    "a": "G39wywquKbHK8F2wZZZFX3fcsyG91VCCbbr6WEVp5axy"
+    "a": "GYqHjuDzTiw7i52Xv1qohDE6eJr6eSZpsrBVikGZyaFV"
    }
   ]
  },
