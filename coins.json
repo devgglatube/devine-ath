@@ -1973,8 +1973,8 @@
   "pr": [
    {
     "d": "meteora",
-    "q": "SOL",
-    "a": "C7r9jXWiVYmBYR2Jj5YSLiEitUGJPjQXWeg7HPU8NwUk"
+    "q": "MET",
+    "a": "HeDHk95272NJCi5k6hijmT7f9ZUyHGda5YYDn5MxxbNs"
    }
   ],
   "bz": 0
@@ -4199,9 +4199,9 @@
   "bz": 0,
   "pr": [
    {
-    "d": "pancakeswap",
-    "q": "SOL",
-    "a": "4nDy9TQUTfqbmexZi25ujv11KMkDfFMmGeKPRw8HryWY"
+    "d": "meteora",
+    "q": "MET",
+    "a": "DMowdMa1AwrTiw2RUJk7igDxCcKDZ5Ra7VqYTT6CZDkw"
    }
   ]
  },
