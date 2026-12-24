@@ -6039,9 +6039,9 @@
   "bz": 0,
   "pr": [
    {
-    "d": "orca",
+    "d": "meteora",
     "q": "SOL",
-    "a": "27ExzqiGapKFd6NhffapRfdSkuykTVUqY5qeuNnrzBNm"
+    "a": "3Mt1bpU3fnSXyPEm66HKKXyQTpLWrwYziPLqwTqK4ZT7"
    }
   ]
  },
@@ -7025,11 +7025,6 @@
   "b": 1,
   "bz": 0,
   "pr": [
-   {
-    "d": "pumpfun",
-    "q": "PAIR",
-    "a": "3JxZdTwmb92tFHtabQWU1czLrNGpVTiP2JCDxYpqfYop"
-   },
    {
     "d": "pumpfun",
     "q": "PAIR",
